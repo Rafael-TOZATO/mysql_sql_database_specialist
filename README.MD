@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner-mysql.jpg" alt="Banner MySQL SQL Database Specialist" width="100%">
+  <img src="1795842105599.gif" alt="MySQL — SQL Database Specialist (Formação Advanced MySQL DBA & Data Modeling)" title="MySQL — SQL Database Specialist (Formação Advanced MySQL DBA & Data Modeling)" width="100%">
 </div>
 
 # Repositório: mysql_sql_database_specialist
@@ -16,20 +16,28 @@ Repositório oficial e estruturado para a formação avançada de **MySQL SQL Da
 
 ## 📬 CONTATOS E PERFIS
 
-💻 **PROJETOS E PORTFÓLIOS**
-* Ecossistema de Aplicativos: [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
-* H-Folio Professional: [h-folio-I0.vercel.app](https://h-folio-I0.vercel.app)
+💻 **PROJECTS & PORTFOLIOS**
+* **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
+* **H-Folio Professional:**<br>https://h-folio-I0.vercel.app
 
-🐙 **CÓDIGOS E REPOSITÓRIOS**
-* GitHub: [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+🧩 **AGENSI.IO**
+* **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
 
-✍️ **ARTIGOS E PUBLICAÇÕES**
-* Medium: [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
-* Comunidade DEV: [dev.to/rafaeltozato](https://dev.to/rafaeltozato)
+🐙 **CODES & REPOSITORIES**
+* **GitHub:**<br>https://github.com/Rafael-TOZATO
 
-💼 **CONTATO**
-* LinkedIn: [linkedin.com/in/rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
-* E-mail: ornelas.tozato@gmail.com
+✍️ **ARTICLES & PUBLICATIONS**
+* **Medium:**<br>https://medium.com/@ornelas.tozato
+* **DEV Community:**<br>https://dev.to/rafaeltozato
+
+🪟 **MICROSOFT LEARN**
+* **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+
+💼 **LINKEDIN**
+* **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
+
+📬 **CONTACT**
+* **E-mail:**<br>ornelas.tozato@gmail.com
 
 ## 📂 Estrutura Detalhada do Repositório
 
