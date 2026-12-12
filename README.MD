@@ -14,11 +14,24 @@
 
 Repositório oficial e estruturado para a formação avançada de **MySQL SQL Database Specialist**, focado no design de arquiteturas relacionais, modelagem conceitual e lógica de bancos de dados, modelagem dimensional, manipulação avançada via DDL/DML, otimização de performance com índices, controle de concorrência, transações seguras e estratégias robustas de backup e recuperação.
 
+
+## 🧩 Skill para Agensi
+
+Este repositório também disponibiliza a **MySQL SQL Database Specialist**, uma Skill para agentes de IA que auxilia em tarefas de modelagem relacional, desenvolvimento e revisão de consultas SQL, criação de objetos programáveis, análise de desempenho e orientação de administração de bancos MySQL.
+
+### Pacote de publicação
+
+- **Arquivo principal:** [agensi-skill/SKILL.md](agensi-skill/SKILL.md)
+- **Referência de escopo e casos de uso:** [agensi-skill/references/escopo-e-casos-de-uso.md](agensi-skill/references/escopo-e-casos-de-uso.md)
+- **Finalidade:** gerar e revisar soluções SQL contextualizadas, com instruções de execução, validação e riscos.
+- **Limite operacional:** a Skill não estabelece conexão nem executa comandos no banco do comprador. A execução ocorre no ambiente controlado pelo usuário.
+
+Para publicação na Agensi, compacte o conteúdo da pasta `agensi-skill` mantendo `SKILL.md` na raiz do ZIP. Revise os scripts de referência antes de executá-los, pois os materiais educacionais podem conter exemplos incompletos ou específicos de uma versão do MySQL.
+
 ## 📬 CONTATOS E PERFIS
 
 💻 **PROJECTS & PORTFOLIOS**
-* **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
-* **H-Folio Professional:**<br>https://h-folio-I0.vercel.app
+* **Professional Technical Hub:**<br>https://rafael-tozato-hub.vercel.app
 
 🧩 **AGENSI.IO**
 * **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
